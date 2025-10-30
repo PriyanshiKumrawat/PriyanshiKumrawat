@@ -37,12 +37,6 @@ From crafting responsive **frontend designs** to developing robust **Django back
 
 ---
 
-### 📊 GitHub Stats
-![Priyanshi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=tokyonight)
-
----
-
 ### 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/priyanshi-kumrawat-a8257932a/)  
 [![Gmail](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyanshikumrawatkumrawat@gmail.com)  
