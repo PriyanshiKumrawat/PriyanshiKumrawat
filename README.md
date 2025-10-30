@@ -24,15 +24,6 @@ From crafting responsive **frontend designs** to developing robust **Django back
 - **Database:** MySQL, Oracle
 - **Tools & Platforms:** Git, GitHub, VS Code, PyCharm 
 
----
-
-### 🌟 Featured Projects
-- 🧾 **HR & Payroll ERP (Django + MySQL + HTML + CSS)** — Employee management with attendance, leave, payroll & performance modules  
-- ☁️ **Weather Web App (React + API)** — Real-time weather app using external API integration  
-- ☁️ **Jaap Counter (HTML + CSS + Javascript)** — Counting on click
-- ☁️ **Personal Portfolio Website (HTML + CSS + Javascript)**  
-
-
 👉 Explore more in my [repositories](https://github.com/PriyanshiKumrawat?tab=repositories)
 
 ---
