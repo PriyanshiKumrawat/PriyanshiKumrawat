@@ -19,15 +19,15 @@ From crafting responsive **frontend designs** to developing robust **Django back
 
 ### 🛠️ Tech Stack
 
-**Frontend:** HTML, CSS, JavaScript, React, Bootstrap, Tailwind  
+**Frontend:** HTML, CSS, JavaScript, React, Bootstrap 
 **Backend:** Python (Django), REST Framework  
-**Database:** MySQL, SQLite  
-**Tools & Platforms:** Git, GitHub, VS Code, PyCharm, Postman  
+**Database:** MySQL, Oracle
+**Tools & Platforms:** Git, GitHub, VS Code, PyCharm 
 
 ---
 
 ### 🌟 Featured Projects
-- 🧾 **HR & Payroll ERP (Django)** — Employee management with attendance, leave, payroll & performance modules  
+- 🧾 **HR & Payroll ERP (Django + MySQL + HTML + CSS)** — Employee management with attendance, leave, payroll & performance modules  
 - ☁️ **Weather Web App (React + API)** — Real-time weather app using external API integration  
 - ☁️ **Jaap Counter (HTML + CSS + Javascript)** — Counting on click
 - ☁️ **Personal Portfolio Website (HTML + CSS + Javascript)**  
