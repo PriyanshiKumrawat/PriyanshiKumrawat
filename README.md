@@ -10,7 +10,7 @@ From crafting responsive **frontend designs** to developing robust **Django back
 ---
 
 ### 🚀 About Me
-- 🌱 Currently mastering **React + Django Integration**  
+- 🌱 Currently mastering **MERN Full Stake**  
 - 🧠 Passionate about **Frontend Development**, **REST APIs**, and **System Design**  
 - ⚙️ I enjoy learning by building — every project starts with curiosity and ends with growth  
 - 🎯 Goal: To create seamless, interactive, and high-performing web apps  
