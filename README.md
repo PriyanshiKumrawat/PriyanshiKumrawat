@@ -33,7 +33,7 @@ From crafting responsive **frontend designs** to developing robust **Django back
 - ☁️ **Personal Portfolio Website (HTML + CSS + Javascript)**  
 
 
-👉 Explore more in my [repositories](https://github.com/YourUsername?tab=repositories)
+👉 Explore more in my [repositories](https://github.com/PriyanshiKumrawat?tab=repositories)
 
 ---
 
