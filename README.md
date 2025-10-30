@@ -19,10 +19,10 @@ From crafting responsive **frontend designs** to developing robust **Django back
 
 ### 🛠️ Tech Stack
 
-**Frontend:** HTML, CSS, JavaScript, React, Bootstrap 
-**Backend:** Python (Django), REST Framework  
-**Database:** MySQL, Oracle
-**Tools & Platforms:** Git, GitHub, VS Code, PyCharm 
+- **Frontend:** HTML, CSS, JavaScript, React, Bootstrap 
+- **Backend:** Python (Django), REST Framework 
+- **Database:** MySQL, Oracle
+- **Tools & Platforms:** Git, GitHub, VS Code, PyCharm 
 
 ---
 
